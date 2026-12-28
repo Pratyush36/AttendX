@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AttendX - Add / Update</title>
+  <link rel="stylesheet" href="StyleAttendX.css">
+</head>
+<body>
+
+  <header>
+    <h1>AttendX</h1>
+    <p>Track attendance per subject and see how many classes you can still skip.</p>
+    <nav>
+      <a href="AttendX.html" class="add">Add / Update</a>
+      <a href="Report.html" class="report">Report</a>
+      <a href="Predict.html" class="predict">Predict</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add or update a subject</h2>
+      <p>Saving a subject that already exists replaces its numbers.</p>
+
+      <form id="subject-form">
+        <div class="field">
+          <label for="subject">Subject name</label><br>
+          <input type="text" id="subject" name="subject">
+        </div>
+        <div class="field">
+          <label for="attended">Classes attended</label><br>
+          <input type="text" id="attended" name="attended">
+        </div>
+        <div class="field">
+          <label for="total">Total classes</label><br>
+          <input type="text" id="total" name="total">
+        </div>
+        <div class="field">
+          <input type="submit" value="Save subject" class="save">
+          <input type="reset" value="Clear form" class="clear">
+        </div>
+      </form>
+
+      <p id="form-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your data is temporary. It is erased when you refresh or close this tab.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* Shared by all 3 pages */
+body {
+    background-color: #b9a3dc;
+    font-family: sans-serif;
+    color: #000000;
+    margin: 0;
+    padding: 25px;
+}
+header {
+    text-align: center;
+}
+header h1 {
+    font-size: 30px;
+}
+header p {
+    font-size: 20px;
+}
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 4px;
+    border-radius: 6px;
+}
+.add {
+    background-color: green;
+    color: white;
+}
+.report {
+    background-color: #facc15;
+    color: black;
+}
+.predict {
+    background-color: #ff9800;
+    color: black;
+}
+main, section, form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+main section {
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    padding: 30px 45px;
+    max-width: 500px;
+    width: 90%;
+    margin: 20px auto;
+}
+.field {
+    margin: 8px;
+}
+input {
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+.save {
+    background-color: green;
+    color: white;
+}
+.clear {
+    background-color: red;
+    color: white;
+}
+.good {
+    color: green;
+}
+.bad {
+    color: red;
+}
+footer {
+    text-align: center;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    main section {
+        padding: 20px;
+    }
+}

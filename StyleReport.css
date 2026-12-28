@@ -1,0 +1,30 @@
+/* Extra styles for Report.html only */
+main section {
+    max-width: 800px;
+}
+table {
+    width: 100%;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+th {
+    background-color: #e4eaf4;
+}
+.safe {
+    background-color: #c8efd6;
+    color: #14633d;
+}
+.risk {
+    background-color: #f8d0cb;
+    color: #a52a1f;
+}
+@media (max-width: 600px) {
+    table {
+        font-size: 13px;
+    }
+    th, td {
+        padding: 4px;
+    }
+}

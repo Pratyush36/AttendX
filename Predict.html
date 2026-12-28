@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AttendX - Predict</title>
+  <link rel="stylesheet" href="StyleAttendX.css">
+  <link rel="stylesheet" href="StylePredict.css">
+</head>
+<body>
+
+  <header>
+    <h1>AttendX</h1>
+    <p>Track attendance per subject and see how many classes you can still skip.</p>
+    <nav>
+      <a href="AttendX.html" class="add">Add / Update</a>
+      <a href="Report.html" class="report">Report</a>
+      <a href="Predict.html" class="predict">Predict</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Predict</h2>
+      <p>Pick a subject to see how many classes you can skip, or must attend, to stay at 75%.</p>
+
+      <div class="field" id="predict-field">
+        <label for="predict-subject">Subject</label><br>
+        <select id="predict-subject" name="predict-subject"></select>
+      </div>
+
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your data is temporary. It is erased when you refresh or close this tab.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

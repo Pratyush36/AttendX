@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AttendX - Report</title>
+  <link rel="stylesheet" href="StyleAttendX.css">
+  <link rel="stylesheet" href="StyleReport.css">
+</head>
+<body>
+
+  <header>
+    <h1>AttendX</h1>
+    <p>Track attendance per subject and see how many classes you can still skip.</p>
+    <nav>
+      <a href="AttendX.html" class="add">Add / Update</a>
+      <a href="Report.html" class="report">Report</a>
+      <a href="Predict.html" class="predict">Predict</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Attendance report</h2>
+      <p>A subject is SAFE at 75% or above, and AT RISK below 75%.</p>
+      <div id="report-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Your data is temporary. It is erased when you refresh or close this tab.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
